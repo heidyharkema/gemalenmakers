@@ -123,6 +123,7 @@ Mascotte: de naam is "KWAKER". Het ontwerp staat nog niet vast; gebruik hem nog 
 - **Toon:** u-vorm voor gemeenten en waterschappen, je/jij voor verwerkers en collega-bedrijven. Deskundig en met bewijs.
 
 ## Nog niet vastgesteld
+- **Oprichtingsjaar: 1984 of 1986?** De site en dit brandbook zeggen "Sinds 1984". In de drukwerkronde van 8 tot 13 december is het jaartal op "Sinds 1986" gezet: op de helmsticker, het rugborduursel, de wandletters en het stickervel, en ook op een advertentievoorbeeld. Eén jaartal kiezen en overal gelijk trekken voordat er besteld wordt.
 - Gemalenmakers-blauw `#385E77` en cyaan `#50C0E0` liggen net naast Kwakernaak-donkerblauw `#355d77` en lichtblauw `#53c2e6`. Of dat bewust is, moet nog worden besloten. Gebruik tot die tijd per merk de eigen kleuren.
 - Kernwaarden en slogan: definitief na de EVP-sessie.
 - Ontwerp mascotte KWAKER.

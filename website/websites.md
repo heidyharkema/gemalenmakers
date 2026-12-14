@@ -4,7 +4,8 @@ Wat Claude moet weten over de twee sites: wat erop staat, hoe ze gebouwd zijn en
 
 ## gemalenmakers.nl (werken bij)
 - **Doel:** de hoofdroute voor kandidaten. Advertenties en posts verwijzen hierheen.
-- **Gebouwd:** ontworpen in Claude Design, omgezet naar 17 losse pagina's met schone adressen (bijvoorbeeld `gemalenmakers.nl/projectleider/`). Lettertypes en beelden staan op de eigen hosting.
+- **Gebouwd:** ontworpen in Claude Design en omgezet naar losse pagina's: de homepage en tien vacaturepagina's onder `gemalenmakers.nl/vacatures/[functie]/` (bijvoorbeeld `/vacatures/projectleider/`). Lettertypes en beelden staan op de eigen hosting. Een kopie van de live site (14 december 2026) staat in `website/gemalenmakers.nl/`; open `index.html` in de browser.
+- **Sollicitatieformulier:** op elke vacaturepagina ("Solliciteer in 2 minuten"), verstuurt via een PHP-script op de hosting. Vragen gaan naar Heidy Harkema.
 - **Hosting:** Yourname (Plesk). Live sinds 10 november 2026.
 - **Stijl:** Gemalenmakers.™, zie `merk/brandbook.md` en `merk/designsysteem.md`.
 
@@ -53,14 +54,13 @@ De volledige teksten staan in `vacatures/`. Link in advertenties naar de vacatur
 - Vragen van kandidaten: Heidy Harkema, h.harkema@kwakernaak.nl
 - Instagram: instagram.com/gemalenmakers
 
-### Nog te doen op de site
-1. "Binnen een paar werkdagen" vervangen door "we bellen je binnen 48 uur".
-2. Salarissen per functie staan in het ontwerp (11 december 2026), maar zijn nog niet live gezet.
-3. "Dynamische organisatie" in de vacature Calculator herschrijven.
-4. De peilschaal (balk met streepjes die meeloopt bij scrollen) staat nog op de site, maar is geschrapt uit de huisstijl.
-5. Sollicitatieformulier: controleren of het echt verstuurt (eerder opende het alleen het mailprogramma) en naar welk adres.
-6. Meting: cookiemelding, Google Analytics en Meta-pixel plaatsen. Daarna aanmelden bij Google Search Console en de sitemap indienen.
-7. In de belofte en het telefoonnummer staat nog een gedachtestreepje.
+### Stand van de live site (gecontroleerd 14 december 2026)
+Al gedaan: salarissen per functie staan op de vacaturepagina's, "binnen 48 uur bellen we je terug" staat erop, "dynamische organisatie" is weg.
+
+Nog te doen:
+1. De peilschaal (de rij peilwaarden die meeloopt bij scrollen) staat nog op de site, maar is geschrapt uit de huisstijl.
+2. Meting: er staat nog geen cookiemelding, Google Analytics of Meta-pixel op. Daarna aanmelden bij Google Search Console met een sitemap.
+3. In de belofte, de titel "Applicateur – Betonbescherming" en het telefoonnummer staat nog een gedachtestreepje.
 
 ## kwakernaak.nl (bedrijf)
 - **Gebouwd:** WordPress, gebouwd en beheerd door Finton Media.

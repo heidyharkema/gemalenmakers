@@ -12,8 +12,8 @@ Dit is de repo van Kwakernaak (Groot-Ammers) om zelf advertentiebeelden, carrous
 ## Indeling
 | Map | Wat |
 |---|---|
-| `merk/` | Merkgids, brandbook (tekst en pdf), designsysteem met `tokens.css`, en het brandbook voor Claude Design |
-| `website/` | Wat er op gemalenmakers.nl en kwakernaak.nl staat en wat daar nog moet gebeuren |
+| `merk/` | Merkgids, brandbook (tekst en pdf), designsysteem met `tokens.css`, het brandbook voor Claude Design en in `merk/drukwerk/` de drukklare uitingen (plaatje plus link naar het drukbestand) |
+| `website/` | Wat er op gemalenmakers.nl en kwakernaak.nl staat en wat daar nog moet gebeuren, plus een kopie van de live site gemalenmakers.nl (alleen om te bekijken; de echte site staat bij Yourname) |
 | `vacatures/` | De vacatureteksten, één per functie |
 | `advertentieteksten/` | Goedgekeurde advertentieteksten per kanaal |
 | `beeldmerken/` | Sjablonen, scripts, eigen foto's, logo's, lettertypes en goedgekeurde voorbeelden |
