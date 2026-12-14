@@ -1,0 +1,72 @@
+/* Designsysteem Gemalenmakers.™: kleuren, letters en componenten.
+   Stand 14 december 2026. Uitleg in merk/designsysteem.md. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=IBM+Plex+Mono:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap");
+
+:root {
+  /* Gemalenmakers (werving) */
+  --gm-inkt: #0B2235;
+  --gm-blauw: #385E77;
+  --gm-blauw-diep: #1F3647;
+  --gm-blauw-licht: #3E7790;
+  --gm-cyaan: #50C0E0;
+  --gm-oranje: #FF6B1A; /* alleen de primaire knop */
+  --gm-creme: #F2F0EA;
+  --gm-zand: #E8E4D9;
+  --gm-gedempt: #44566A;
+  --gm-licht-op-donker: #D3E0EA;
+  --gm-verloop: linear-gradient(115deg, #1F3647 0%, #385E77 52%, #3E7790 100%);
+
+  /* Kwakernaak (bedrijf en Incaline) */
+  --kw-donkerblauw: #355d77;
+  --kw-lichtblauw: #53c2e6;
+  --kw-wit: #ffffff;
+
+  /* Letters */
+  --font-kop: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-label: "IBM Plex Mono", ui-monospace, monospace;
+  --font-kwakernaak: "Roboto", system-ui, sans-serif;
+
+  --fs-h1: clamp(40px, 6vw, 84px);
+  --fs-h2: clamp(30px, 4.4vw, 56px);
+  --fs-lead: clamp(20px, 2vw, 30px);
+  --fs-body: clamp(17px, 1.3vw, 20px);
+  --fs-label: 12px;
+
+  /* Vorm */
+  --r-foto: 24px;   /* 14 tot 40 px */
+  --r-kaart: 18px;
+  --r-pil: 999px;   /* knoppen op de site */
+  --r-advertentie: 0; /* knoppen in advertentiebeelden */
+  --max-breedte: 1600px;
+}
+
+body { background: var(--gm-creme); color: var(--gm-inkt); font: 400 var(--fs-body)/1.6 var(--font-kop); }
+
+h1 { font: 700 var(--fs-h1)/0.98 var(--font-kop); font-stretch: 94%; letter-spacing: -0.035em; }
+h2 { font: 600 var(--fs-h2)/1.04 var(--font-kop); font-stretch: 94%; letter-spacing: -0.03em; }
+.lead { font: 500 var(--fs-lead)/1.25 var(--font-kop); letter-spacing: -0.015em; }
+.label { font: 500 var(--fs-label)/1.2 var(--font-label); text-transform: uppercase; letter-spacing: 0.14em; }
+
+.woordmerk { font-family: var(--font-kop); font-weight: 700; font-stretch: 94%; letter-spacing: -0.035em; }
+.woordmerk .punt { color: var(--gm-cyaan); }
+.woordmerk sup { font-size: 30%; vertical-align: super; }
+
+.knop { display: inline-flex; gap: .5em; align-items: center; min-height: 44px; padding: 15px 24px;
+  border-radius: var(--r-pil); font: 600 17px/1 var(--font-kop); text-decoration: none; }
+.knop::after { content: "→"; transition: transform .3s; }
+.knop:hover::after { transform: translateX(5px); }
+.knop-primair { background: var(--gm-oranje); color: var(--gm-inkt); }
+.knop-secundair { background: transparent; color: var(--gm-inkt); border: 1.5px solid var(--gm-inkt); }
+
+.markering { background: var(--gm-cyaan); color: var(--gm-inkt); padding: 0 .15em; }
+
+.sectielabel { display: flex; align-items: center; gap: 12px; }
+.sectielabel::before { content: ""; width: 8px; height: 8px; background: var(--gm-cyaan); }
+.sectielabel::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .3; }
+
+.donker { background: var(--gm-verloop); color: var(--gm-creme); }
+.donker .secundair { color: var(--gm-licht-op-donker); }
+
+.waterlijn { height: 48px; background: var(--gm-cyaan); border-top: 3px solid var(--gm-creme); }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
